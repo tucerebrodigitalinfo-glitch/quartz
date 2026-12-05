@@ -1,13 +1,13 @@
 ---
 publish: true
 created: 2026-11-08T06:21:40.320Z
-modified: 2026-12-05T22:57:04.478Z
+modified: 2026-12-05T23:07:27.898Z
 ---
 
 #Km0 #TCD 
 ### [Presentación](https://gamma.app/docs/TCD-Explorer-un-atlas-para-explorar-el-conocimiento-iudaqmeh9writs9)
 
-<iframe src="https://gamma.app/embed/iudaqmeh9writs9" style="width: 700px; max-width: 100%; height: 450px" allow="fullscreen" title="TCD Explorer: un atlas para explorar el conocimiento"></iframe>
+<iframe src="https://gamma.app/embed/iudaqmeh9writs9" style="width:100%; aspect-ratio:16/10; height:auto; border:0;" allow="fullscreen" allowfullscreen loading="lazy" title="Presentación de TCD Explorer"></iframe>
 
 # Nuestro sistema de navegación por el observatorio del conocimiento: 
 
