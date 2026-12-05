@@ -1,11 +1,13 @@
 ---
 publish: true
 created: 2026-11-08T06:21:41.933Z
-modified: 2026-12-05T20:39:29.036Z
+modified: 2026-12-05T22:58:08.316Z
 ---
 
 #TCD  #Explorer #Explorar #Formación #Índices #Aprender #Km0
 ### [Presentación](https://gamma.app/docs/TCD-Explorer-un-atlas-para-explorar-el-conocimiento-iudaqmeh9writs9)
+
+<iframe src="https://gamma.app/embed/iudaqmeh9writs9" style="width: 700px; max-width: 100%; height: 450px" allow="fullscreen" title="TCD Explorer: un atlas para explorar el conocimiento"></iframe>
 
 TCD Explorer es una puerta de entrada al conocimiento.
 
